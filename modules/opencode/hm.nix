@@ -6,7 +6,7 @@ mkTarget {
         theme = "stylix";
       in
       {
-        tui = { inherit theme; };
+        cli = { inherit theme; };
         themes.${theme} = {
           theme = {
             accent = {
